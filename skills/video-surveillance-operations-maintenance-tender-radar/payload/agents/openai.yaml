@@ -1,0 +1,19 @@
+display_name: "视频监控运维招投标商机雷达"
+display_name_en: "Video Surveillance Operation and Maintenance Tender Radar"
+short_description: "发现视频监控运维服务商机，核验点位范围、巡检频次、响应时限与SLA、备件边界及驻场资质"
+description: "查询以视频监控运维（既有视频监控系统的巡检维保、故障抢修、前端摄像机与平台运维、监控中心值守、备件更换与运维外包框架）为标的的招标、中标、意向与变更公告。按类别、地区、时间、金额筛选，输出清单；默认全国近30天第1页，分析默认近6个月采样。区分日常巡检维保、故障抢修与备件、平台与存储运维、驻场值守与运维外包四类形态；仅写「视频监控」「监控系统」而未披露是运维服务还是新建工程、设备货物采购、智能化改造、安防集成、动环监控或同词异义品类的，标「运维标的待核验」；未披露点位数量与范围、在用系统品牌与平台、巡检频次、响应时限与SLA、备件与更换边界、驻场人数、服务期与验收资质的标「运维范围待核验」。点位、SLA、频次、服务期与计价以公告原文为准，不预设厂商型号，不代为选型或投标。排除新建视频监控工程与设备采购、智能化AI改造、安防集成施工、门禁周界与报警、机房动环监控、通用IT运维、网络与服务器维保、物业保安值守、监控视频内容服务、监控软件平台开发、布线与立杆土建、摄像头单采、视频会议系统。"
+default_prompt: "使用 $video-surveillance-operations-maintenance-tender-radar 查找视频监控运维服务商机，并依据公告核验点位数量与范围、巡检频次、响应时限与SLA、备件与更换边界、驻场人数及服务期。"
+examples_zh:
+  - "查全国近30天视频监控运维服务项目的招标公告，先看第1页。"
+  - "核验这份视频监控运维公告是否写明点位数量与范围、巡检频次、响应时限与SLA、备件与更换边界、驻场人数、服务期及验收资质要求。"
+  - "分析近6个月视频监控运维公告的地区分布，区分日常巡检维保、故障抢修与备件、平台与存储运维、驻场值守与运维外包，说明样本范围与限制。"
+examples_en:
+  - "Find video surveillance O&M service tenders nationwide from the last 30 days and show the first page."
+  - "Verify whether this surveillance O&M tender states the point counts and scope, inspection frequency, response time and SLA, spare parts and replacement boundaries, on-site staffing, service term and acceptance qualifications."
+  - "Analyze the regional distribution of video surveillance O&M notices over the last six months, separating routine inspection, fault repair and spare parts, platform and storage upkeep, and on-site staffing with outsourcing, and state the sample limits."
+interface:
+  display_name: "视频监控运维招投标商机雷达"
+  short_description: "发现视频监控运维服务商机，核验点位范围、巡检频次、响应时限与SLA、备件边界及驻场资质"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $video-surveillance-operations-maintenance-tender-radar 查找并核验视频监控运维服务商机。"
